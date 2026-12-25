@@ -28,12 +28,12 @@ server:
 mail:
   host: smtp.gmail.com
   port: 587
-  username: chakirlatifa2001@gmail.com
+  username: 
   password: pleg lcgg coss bhub
   properties:
     mail.smtp.auth: true
     mail.smtp.starttls.enable: true
 zoom:
-  client-id: hYUeFx46SjWSlxAPDugYQ
-  client-secret: g4KvK32MkGcvAWK4NEqUMDz0Xn1slwMf
-  account-id: FC8LKKWtRymbZCOoxTdywQ
+  client-id: 
+  client-secret: 
+  account-id: 
